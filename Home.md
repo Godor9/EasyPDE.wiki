@@ -1,8 +1,9 @@
 Welcome to the EasyPDE wiki
 These are the things I would like to do:
-1. explicit solution of 1D diffusion equation.
-2. implicit solution of 1D diffusion equation. explain the idea of Pseudo transient method.
-3. PT method for Stokes equation
+1. Explicit solution of 1D diffusion equation.
+2. Implicit solution of 1D diffusion equation. explain the idea of Pseudo transient method.
+3. Speed up the PT method for 1D diffusion equation by dampening scheme!
+4. PT method for Stokes equation
 
 
 1. Jupyter file to explain the physical and numerical process 
